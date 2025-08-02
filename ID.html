@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Card</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ID.css">
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="id-card-container">
+        <div id="idCard" class="id-card flex flex-col items-center text-center">
+
+            <img id="profilePhoto" src="Myphoto.jpg" class="profile-photo">
+          
+            <h1 id="userName" class="name">PRATIBHA PANDA</h1>
+            <p id="userTitle" class="title">WEB DEVELOPER</p>
+
+            <div class="w-full text-left">
+                <h3 class="section-title">Contact Information</h3>
+                <ul class="details-list contact-info">
+                    <li>
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16 20h2V4h-2M6 20h2V4H6M11 20h2V4h-2"/></svg>
+                        <span id="userId">ID: 2201010026</span>
+                    </li>
+                    <li>
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        <a href="pratibhaa2005@gmail.com" id="Email">pratibhaa2005@gmail.com</a>
+                    </li>
+                    <li>
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15.5V12h2v5.5h-2zm-1-8h2V7h-2v2z"/></svg>
+                        <span id="userCompany">Company: Microsoft</span>
+                    </li>
+                </ul>
+            </div>
+            
+        
+            <div id="editFields" class="edit-fields w-full text-left">
+                <label for="inputName">Name</label>
+                <input type="text" id="inputName" placeholder="Enter Name">
+
+                <label for="inputTitle">Title</label>
+                <input type="text" id="inputTitle" placeholder="Enter Title">
+
+                <label for="inputCompany">Company</label>
+                <input type="text" id="inputCompany" placeholder="Enter Company">
+
+                <label for="inputEmail">Email</label>
+                <input type="email" id="inputEmail" placeholder="Enter Email">
+                
+    
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>
